@@ -2,7 +2,7 @@
 
 An owner-operated agentic job search assistant. It evaluates a role against a resume, researches company context supplied by the user, prepares application material, and checks the draft against the source resume before returning it for human review.
 
-This is a standalone service. The planned integration is to expose its interface from the owner-only area of Resume Companion while keeping the workflow service and its dependencies separate.
+This is a standalone service. An owner-page UI and authenticated proxy have been added to the local Resume Companion checkout, but those integration changes have not yet been pushed to its GitHub repository.
 
 ## First milestone
 
@@ -50,7 +50,7 @@ The owner token is for a trusted server-to-server call. Do not put it in browser
 
 ## Roadmap
 
-1. **Foundation in place:** owner-only graph workflow, structured output, and Resume Companion owner-page screen.
+1. **Foundation in place:** owner-only graph workflow and structured output. The Resume Companion owner-page integration is ready in the local checkout and pending its own commit and push.
 2. Add a web research tool with source links and bounded usage.
 3. Add evaluation and observability for quality, latency, and token cost.
 4. Add a review-and-revise checkpoint before drafts are finalized.
@@ -58,4 +58,4 @@ The owner token is for a trusted server-to-server call. Do not put it in browser
 
 ## Architecture
 
-See [docs/architecture.md](docs/architecture.md). The owner-page screen and authenticated backend proxy are part of the [Resume Companion repository](https://github.com/utheebant/resume-companion).
+See [docs/architecture.md](docs/architecture.md). The planned target for the owner-page screen and authenticated backend proxy is the [Resume Companion repository](https://github.com/utheebant/resume-companion).

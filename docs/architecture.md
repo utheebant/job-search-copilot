@@ -34,4 +34,4 @@ The graph keeps these stages explicit and ordered. Later work can add bounded re
 
 ## Planned owner-page integration
 
-The owner-page navigation item and screen are implemented in the Resume Companion repository. The screen calls Resume Companion's authenticated server, which proxies requests to this service. Keep the service token out of browser JavaScript and do not expose this API publicly without authentication.
+The owner-page navigation item, screen, and server-side proxy are implemented in the local Resume Companion checkout; those changes still need to be pushed to its GitHub repository. The screen calls Resume Companion's authenticated server, which proxies requests to this service. Keep the service token out of browser JavaScript and do not expose this API publicly without authentication.
